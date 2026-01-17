@@ -1,0 +1,26 @@
+name: flourmilldistribution
+description: Wholesale Product Delivery Management Application.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.7.2
+
+# Add regular dependencies here.
+dependencies:
+  cached_network_image: ^3.4.1
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  shared_preferences: ^2.3.3
+  # path: ^1.8.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+  test: ^1.24.0
+
+
+flutter:  
+  uses-material-design: true
